@@ -1,8 +1,8 @@
 # Sparrow2, Wi-Fi and Bluetooth
 
-> [This repository includes 0700 images](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[Contents](../README.md) · [Русский](../../ru/firmware/radio.md) · 2026-12-18
+[Contents](../README.md) · 2026-12-18
 
 The reference is the primary slot of Lito X1 release `01.00.0200`. `wlm_cfg.json` identifies the modem as `sparrow2`. Wi-Fi and Bluetooth settings are in `wms.json`.
 

@@ -1,8 +1,8 @@
 # DJI Lito X1 · 01.00.0700 · Images
 
-> [This repository includes 0700 images](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[All releases](../versions.md) · [Release](0700.md) · **Images** · [Programs and settings](0700-files.md) · [Image tree](../firmware/0700-tree.md) · [Русский](../../ru/releases/0700-images.md)
+[All releases](../versions.md) · [Release](0700.md) · **Images** · [Programs and settings](0700-files.md) · [Image tree](../firmware/0700-tree.md)
 
 [0200](0200-images.md) · [0300](0300-images.md) · [0400](0400-images.md) · [0500](0500-images.md) · [0600](0600-images.md) · **0700**
 
@@ -10,7 +10,7 @@ Partition images, protected containers and available plaintext files are listed 
 
 The baseline catalogue is [0200](0200-images.md). Each reused plaintext file has a source release.
 
-**This checkout** includes [open OTA files](../../../../firmware/0700/ota/0700-open.zip), [XML](../../../../firmware/0700/package/wa151.cfg.xml) and [extraction tools](../../../../UNPACK-EN.md). Tables below describe the original collection. The `0802` ZIP and `vendor.raw.img` embed encrypted images and are excluded. Verified plaintext is available for 26 protected `vendor` files.
+**This checkout** includes [open OTA files](../../../../firmware/0700/ota/0700-open.zip), [XML](../../../../firmware/0700/package/wa151.cfg.xml) and [extraction tools](../../../../UNPACK-EN.md). Tables below describe the original collection. The checkout omits the mixed `0802` ZIP and the full `vendor.raw.img`. The [0700 release](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0700) includes `vendor.raw.img` and the individual OTA files. Verified plaintext is available for 26 protected `vendor` files.
 
 ## System and partition images
 

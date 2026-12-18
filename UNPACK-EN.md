@@ -1,6 +1,6 @@
 # Extracting WA151 01.00.0700 plaintext images
 
-[Home](README.md) · [Русский](UNPACK-RU.md) · [Image catalogue](docs/wa151/en/releases/0700-images.md)
+[Home](README.md) · [Image catalogue](docs/wa151/en/releases/0700-images.md)
 
 Run these commands at the repository root with Python 3.11 or later. The main tool uses the standard library and runs no firmware code. Run `git lfs pull` after cloning. All 43 inputs take 477.8 MiB. Extracting the 41 plaintext files adds about 105.3 MiB. The system archive is handled separately.
 
@@ -79,7 +79,7 @@ The [script](tools/filesystem.py) writes to `work/fs/`. A full filesystem extrac
 | `metadata` | Four META-INF files and `compatibility.zip`. No update code is run. |
 | `system` | Rebuilds ext4 from `system.new.dat.br` using `system.transfer.list`. Requires Brotli. |
 | `squashfs` | Extracts `squashfs.img`. |
-| `vendor` | Restores 59 open files including six SDRH files. Protected IMaH containers and the ext4 journal are excluded. The original `vendor.raw.img` cannot be reconstructed. |
+| `vendor` | Restores 59 open files including six SDRH files. Protected IMaH containers and the ext4 journal are excluded. The full `vendor.raw.img` is available in the [0700 release](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0700). |
 | `sdrh` | Only the six Sparrow2 data files. Checks SDRH headers and lengths. |
 | `blocks` | Only the three `system.*` entries, including the empty `system.patch.dat`. |
 

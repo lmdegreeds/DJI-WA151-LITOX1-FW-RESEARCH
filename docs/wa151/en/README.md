@@ -1,8 +1,8 @@
 # DJI Lito X1 firmware · WA151
 
-> [This repository includes 0700 images](../../../README.md) · [Extraction](../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../README.md) · [Extraction](../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[WA151](../../WA151-ARCHITECTURE-2026-12-18.md) · [Русский](../ru/README.md) · 2026-12-18
+[WA151](../../WA151-ARCHITECTURE-2026-12-18.md) · 2026-12-18
 
 ## Baseline firmware 01.00.0200
 

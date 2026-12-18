@@ -1,29 +1,50 @@
-# DJI Lito X1 · WA151
+# DJI Lito X1 · WA151 firmware
 
-**[Справочник](docs/wa151/ru/README.md) · [Handbook](docs/wa151/en/README.md) · [Распаковка](UNPACK-RU.md) · [Extraction](UNPACK-EN.md)**
+[Handbook](docs/wa151/en/README.md) · [Compare versions](docs/wa151/en/versions.md) · [Downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) · [Extraction guide](UNPACK-EN.md)
 
-## 01.00.0700
+The handbook follows six firmware versions from `01.00.0200` to `01.00.0700`. The tree below shows the `0200` baseline, Android build `30090`. Its E3 partitions came from a separate main-slot capture. A check mark indicates available data, including verified matches from other versions.
 
-В набор `0700` входят 41 проверенная расшифровка, XML-манифест и архив открытых системных данных. [Дерево образов](docs/wa151/ru/firmware/0700-tree.md) показывает полную структуру выпуска. В [каталоге](docs/wa151/ru/releases/0700-images.md) имена без ссылок относятся к исходному исследованию. Для сравнения сохранены страницы справочника `0200–0700` с базовой версией `0200`.
+[![WA151 01.00.0200 firmware tree with the update package, E3 and M7 boot images, filesystems and Sparrow2](docs/wa151/figures/WA151-0200.png)](docs/wa151/figures/WA151-0200.png)
 
-This checkout contains 41 verified plaintext files for `0700`, the XML manifest and an archive of open system data. The [image tree](docs/wa151/en/firmware/0700-tree.md) covers the entire release. Unlinked paths in the [catalogue](docs/wa151/en/releases/0700-images.md) refer to the original research workspace. The handbook covers `0200–0700` with `0200` as its baseline.
+[Read the 0200 tree](docs/wa151/en/firmware/0200-tree.md) · [Open the vector diagram](docs/wa151/figures/WA151-0200.svg) · [How matches were verified](docs/wa151/en/evidence.md)
 
-| Данные · Files | Количество · Count | Байт · Bytes | Источник · Source |
+## Firmware downloads
+
+Choose a version on GitHub Releases. Each ZIP can be extracted independently. All archives for a version share one directory, so you can also extract them together. The downloads preserve encrypted images, plaintext files and duplicate filesystem representations where available. They exclude user data, device-specific settings, calibration dumps and logs.
+
+| Version | Downloads | Contents |
+| --- | --- | --- |
+| [01.00.0200](docs/wa151/en/firmware/0200-tree.md) | [Release assets](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0200) | Main-slot firmware partitions, filesystem TARs, E3 and Sparrow2 files |
+| [01.00.0600](docs/wa151/en/firmware/0600-tree.md) | [Release assets](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0600) | OTA files, raw system and vendor images, E3 and Sparrow2 files |
+| [01.00.0700](docs/wa151/en/firmware/0700-tree.md) | [Release assets](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0700) | OTA files, raw images, bootloader and M7 images, E3 and Sparrow2 files |
+
+For `0300`, `0400` and `0500`, see the [documentation index](docs/WA151-ARCHITECTURE-2026-12-18.md). The catalogues inventory the original research collection. Some entries have no downloadable file.
+
+Each release includes `SHA256SUMS.txt` for the ZIPs and `FILES.sha256` for their contents. Download the files for one version into a separate folder. Run these checks there with GNU Coreutils, first after downloading and then after extracting.
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS.txt
+sha256sum --check --ignore-missing FILES.sha256
+```
+
+## Files in the Git checkout
+
+The [0700 catalogue](docs/wa151/en/releases/0700-images.md) links to 41 verified plaintext files, the XML manifest and a reduced archive of open system data. The source column identifies the version that supplied each file.
+
+| Files | Count | Bytes | Source |
 | --- | ---: | ---: | --- |
-| [E3](firmware/0700/nested) | 5 | 24 398 112 | 0700 |
-| [Sparrow2](firmware/0700/radio) | 5 | 1 826 336 | 0700 |
-| [Периферия · Peripherals](firmware/0700/modules) | 10 | 3 942 339 | 0700 |
-| [ADS-B · ELF](firmware/0700/ta) | 1 | 128 400 | 0600 |
-| [Модели · Models](firmware/0700/ml) | 20 | 81 145 036 | 0200 |
-| [XML](firmware/0700/package/wa151.cfg.xml) | 1 | 12 521 | 0700 |
-| [Системные данные · Open system data](firmware/0700/ota/0700-open.zip) | 1 | 389 583 238 | 0700 |
-| **[SHA-256 · manifest.json](manifest.json)** | **43** | **501 035 982** | |
+| [E3](firmware/0700/nested) | 5 | 24,398,112 | 0700 |
+| [Sparrow2](firmware/0700/radio) | 5 | 1,826,336 | 0700 |
+| [Peripherals](firmware/0700/modules) | 10 | 3,942,339 | 0700 |
+| [ADS-B ELF](firmware/0700/ta) | 1 | 128,400 | 0600 |
+| [ML models](firmware/0700/ml) | 20 | 81,145,036 | 0200 |
+| [XML](firmware/0700/package/wa151.cfg.xml) | 1 | 12,521 | 0700 |
+| [Open system data](firmware/0700/ota/0700-open.zip) | 1 | 389,583,238 | 0700 |
+| **[SHA-256 manifest](manifest.json)** | **43** | **501,035,982** | |
 
-[Правила сопоставления](docs/wa151/ru/evidence.md) · [How matches were established](docs/wa151/en/evidence.md) · [Все выпуски · Release index](docs/WA151-ARCHITECTURE-2026-12-18.md)
+### Extract the checkout
 
-## Быстрый старт · Quick start
-
-Python 3.11+ · Git LFS
+Run these commands at the repository root with Python 3.11 or later and Git LFS installed.
 
 ```sh
 git lfs install
@@ -33,10 +54,6 @@ python -I -B tools/unpack.py all --out work
 python -I -B tools/filesystem.py verify
 ```
 
-Скрипты проверяют SHA-256 и сохраняют результаты в `work/`. Для [распаковки системных данных](UNPACK-RU.md#ota) нужны Brotli и 7-Zip. Архив `0700-open.zip` содержит 68 элементов. Из `vendor` исключены все 109 защищённых контейнеров. Для 26 из них сохранены проверенные открытые копии отдельно, для остальных 83 расшифровки нет. Исходный пакет, смешанный ZIP `0802` и дубли распакованных файловых систем не включены. Набор предназначен только для изучения.
+The scripts verify SHA-256 and write extracted files to `work/`. To [extract system data](UNPACK-EN.md#ota), install Brotli and 7-Zip. The 68 entries in `0700-open.zip` exclude all 109 protected `vendor` containers. Verified plaintext is available separately for 26 of them. The [0700 release](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases/tag/v01.00.0700) includes the full `vendor.raw.img`.
 
-The scripts check SHA-256 and write results to `work/`. To [extract system data](UNPACK-EN.md#ota), install Brotli and 7-Zip. The `0700-open.zip` archive holds 68 entries. All 109 protected `vendor` containers were excluded. Verified plaintext for 26 is stored separately. The other 83 lack verified plaintext. The original package, mixed `0802` ZIP and duplicate filesystem trees are omitted. This is a research collection and cannot be flashed.
-
-![WA151 0700 image tree](docs/wa151/figures/WA151-0700.png)
-
-The [repository license](LICENSE) applies to original project work. Third-party firmware remains subject to its owners’ rights.
+These files are for offline research. The collection is unsuitable for flashing. The [license](LICENSE) covers original project work. Third-party firmware remains subject to its owners’ rights.

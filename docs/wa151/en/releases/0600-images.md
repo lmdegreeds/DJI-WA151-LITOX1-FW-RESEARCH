@@ -1,8 +1,8 @@
 # DJI Lito X1 · 01.00.0600 · Images
 
-> [This repository includes 0700 images](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[All releases](../versions.md) · [Release](0600.md) · **Images** · [Programs and settings](0600-files.md) · [Image tree](../firmware/0600-tree.md) · [Русский](../../ru/releases/0600-images.md)
+[All releases](../versions.md) · [Release](0600.md) · **Images** · [Programs and settings](0600-files.md) · [Image tree](../firmware/0600-tree.md)
 
 [0200](0200-images.md) · [0300](0300-images.md) · [0400](0400-images.md) · [0500](0500-images.md) · **0600** · [0700](0700-images.md)
 

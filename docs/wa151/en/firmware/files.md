@@ -1,8 +1,8 @@
 # Services and files by function
 
-> [This repository includes 0700 images](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../../README.md) · [Extraction](../../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[Contents](../README.md) · [Русский](../../ru/firmware/files.md) · 2026-12-18
+[Contents](../README.md) · 2026-12-18
 
 ## File changes from 0200 to 0700
 

@@ -1,8 +1,8 @@
 # DJI Lito X1 releases · 0200–0700
 
-> [This repository includes 0700 images](../../../README.md) · [Extraction](../../../UNPACK-EN.md). Other paths refer to the original research workspace.
+> [0700 checkout](../../../README.md) · [Extraction](../../../UNPACK-EN.md). [Release downloads](https://github.com/lmdegreeds/DJI-WA151-LITOX1-FW-RESEARCH/releases) cover 0200, 0600 and 0700. Paths in the catalogues refer to the original workspace.
 
-[Contents](README.md) · [Русский](../ru/versions.md) · 2026-12-18
+[Contents](README.md) · 2026-12-18
 
 Each of the six original tar packages was checked against its manifest and 11 modules. Select a release for the package inventory and comparison with `0200`. The image catalogue shows sizes and digests. The program index explains file roles.
 
