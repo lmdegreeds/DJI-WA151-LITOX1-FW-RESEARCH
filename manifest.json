@@ -1,0 +1,351 @@
+{
+  "release": "01.00.0700",
+  "count": 43,
+  "bytes": 501035982,
+  "files": [
+    {
+      "path": "firmware/0700/nested/bootloader_0700.bin",
+      "group": "E3",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 237472,
+      "sha256": "71263bcffd691a8515bd80d753220571fa3f2f5204f5e7ebbe5b1204461f7c8b"
+    },
+    {
+      "path": "firmware/0700/nested/m7firmware_0700.bin",
+      "group": "E3",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 1957344,
+      "sha256": "15ac26ca0a0906314f65e05f44bf2a36db3ad713467576013582cd1f20cf728f"
+    },
+    {
+      "path": "firmware/0700/nested/normal_0700.bin",
+      "group": "E3",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 21544992,
+      "sha256": "3c7e93f2d9d5d650e2396609334780778cd56e2d8b45775881c96a1ae3713926"
+    },
+    {
+      "path": "firmware/0700/nested/scp_0700.bin",
+      "group": "E3",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 119008,
+      "sha256": "9786fc7579bf5be8c2a18f64c3d548f48bfda9fb99d9fa0bba1c6fd1afec73ab"
+    },
+    {
+      "path": "firmware/0700/nested/tos_0700.bin",
+      "group": "E3",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 539296,
+      "sha256": "ab0ecd54b1bec2e47665fcf837e36edc87bfb2aac410491ed151efe338db318c"
+    },
+    {
+      "path": "firmware/0700/radio/ap.bin",
+      "group": "Radio",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 362592,
+      "sha256": "4e912fdf6296161534f8ee3a9ffc6e0d4279004c2baaba897df7c7e2b23d281e"
+    },
+    {
+      "path": "firmware/0700/radio/cp.bin",
+      "group": "Radio",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 515552,
+      "sha256": "1968f5f939d9a3d6292582e4871ea3373cbb7f3d4acdf12e14001dfbc58d31de"
+    },
+    {
+      "path": "firmware/0700/radio/dsp.bin",
+      "group": "Radio",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 255552,
+      "sha256": "729483845d3f463ddc79fa0557f2ca2cfe42c14e0eb5fe1be3fb08e9bc345504"
+    },
+    {
+      "path": "firmware/0700/radio/l1c.bin",
+      "group": "Radio",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 646432,
+      "sha256": "d25fd6d29652faf8b55cfa9c24b38e89f31923e8380e60d2f1090b7e60af17bd"
+    },
+    {
+      "path": "firmware/0700/radio/scp.bin",
+      "group": "Radio",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 46208,
+      "sha256": "c507634fed4c827590cca5c64408773d6dc7f2cdf10ff3537764698bdd16d483"
+    },
+    {
+      "path": "firmware/0700/modules/B38K.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 208784,
+      "sha256": "dfdabb464b427d375ade2850fd9c7a2fc21a0d6c665e40fa6c9984808cb497c7"
+    },
+    {
+      "path": "firmware/0700/modules/B38P.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 208784,
+      "sha256": "781b948164860202b922d33766ab2a5ebb31f604cac9e2957b88a1c6c196c0d3"
+    },
+    {
+      "path": "firmware/0700/modules/B39K.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 210032,
+      "sha256": "2dff6ce676d4af44fac7a18a7a5731aaf59ddefebdbef7b657d228a67c15502d"
+    },
+    {
+      "path": "firmware/0700/modules/B39P.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 209984,
+      "sha256": "6e1630b2fd9c6860e77353bf5e190826d975930c104dc8f8e94718e184dc0bfa"
+    },
+    {
+      "path": "firmware/0700/modules/bk1661.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0600",
+      "bytes": 2097184,
+      "sha256": "16c3e0321bb97e9163acd9974f7f48b4ac3a0668900f0081d745d90eba2a0624"
+    },
+    {
+      "path": "firmware/0700/modules/BTPK.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 210960,
+      "sha256": "7db5c88a853dd0bad8478b355c3f0da79f120c7ea2168b4c102f9ffcce1ba333"
+    },
+    {
+      "path": "firmware/0700/modules/BTPP.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 210960,
+      "sha256": "090cbd6a8b56f0f0b8d2e2485dec2c4e09fbbf32cc0bbf73c0668482b8abe213"
+    },
+    {
+      "path": "firmware/0700/modules/mc01.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0500",
+      "bytes": 64160,
+      "sha256": "c6bd3a04cc90df48c3ae722ee3e9522aa10a755e9fa61e50e32ffb5c702fbcdd"
+    },
+    {
+      "path": "firmware/0700/modules/mc02.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0600",
+      "bytes": 84793,
+      "sha256": "8551f18189cfef3cb693b490bfcac57a0aec5b0220dbde667a40162a4a62a4ac"
+    },
+    {
+      "path": "firmware/0700/modules/uc6580.out",
+      "group": "Modules",
+      "source_release": "0700",
+      "first_verified": "0600",
+      "bytes": 436698,
+      "sha256": "df6c15679340bc0debaf251d296a5487cbd50e59484040d371fd13a7da6e227f"
+    },
+    {
+      "path": "firmware/0700/ta/ad09a153_0600_plain.elf",
+      "group": "TA",
+      "source_release": "0600",
+      "first_verified": "0600",
+      "bytes": 128400,
+      "sha256": "1372d0aad7985281836a399c2abd13ad1b39dd1af613954b2cfc2ade1d72acf9"
+    },
+    {
+      "path": "firmware/0700/ml/cnn_depth_big_acc_640X448.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 2539328,
+      "sha256": "23c863c139e3407a0d6bea48a475d187c12011207a79f0ed7921a74ee2aee99b"
+    },
+    {
+      "path": "firmware/0700/ml/cnn_depth_big_acc_640X448_night.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 2447976,
+      "sha256": "717148e2e4e06c23cda45e9a87cdaaaa8b162a29754d6e66b90fd61b3e6d5bee"
+    },
+    {
+      "path": "firmware/0700/ml/cnn_depth_big_acc_640X640.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 2674452,
+      "sha256": "807553f9307105e892dfe1a540b5b9c6be74cc1e26a8a066d2e3f653207d435c"
+    },
+    {
+      "path": "firmware/0700/ml/cnn_depth_big_acc_640X640_night.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 2585856,
+      "sha256": "217c9ed770a777154ee48e94280e073b07e6c74b8de698d28ae670b40b18bfa3"
+    },
+    {
+      "path": "firmware/0700/ml/cnn_depth_big_acc_large_model_640X448_night.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 8472484,
+      "sha256": "63d2ae6f47a1a7b4b7a71991e0c082ed7146ff9ce2c535354e7b3bc6461824ca"
+    },
+    {
+      "path": "firmware/0700/ml/down_hand_center_detect_320x320.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1198680,
+      "sha256": "9126e5e4729317d5d7fe2eb88bb6a1113165979332c46989fbc668efcbb04fe4"
+    },
+    {
+      "path": "firmware/0700/ml/down_hand_classify_120x120.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 184756,
+      "sha256": "cb27f54716c7f584c9942668dc478545ac794a03111825ead4010d8239f32662"
+    },
+    {
+      "path": "firmware/0700/ml/marker_qat_down.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 354520,
+      "sha256": "664fcddeb8973260d55810eb6297b01443961a9f432a60c0da50e469e6cc1680"
+    },
+    {
+      "path": "firmware/0700/ml/net_shadow_down_day_e3.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1722988,
+      "sha256": "cef63aa3ecfaf6b97b20357f75c39b50fd5dd7b523a4bfecd729e0389111a410"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_down_day_e3.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1841960,
+      "sha256": "60a3c97f5cfb986e25a7a3245af1ca1afdb7c1d482ecca2cf81198f5ae162cfc"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_down_qat_e3_acc_case0_graph.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1044968,
+      "sha256": "31c7502b86afba7f89cea24e103358900a634f09d74d4b474573e997c9f96fa5"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_fblr_night_qat_e3_acc_case0_graph.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1225976,
+      "sha256": "3dc13af1806b31c1130dc1cd5786ecae294f93448088dd907ac9ed8af5de08ad"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_fblr_qat_e3_acc_case0_graph.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1228468,
+      "sha256": "cf0ec1d3148fb35fe3b0cebf56e4070670fbfb460c06d41df5196e5bea5574af"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_main_camera_day_e3.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1747724,
+      "sha256": "c1226af6f6721af5dc3101bca81971e2fe80081378d9f96b0161962a86cc3ad2"
+    },
+    {
+      "path": "firmware/0700/ml/net_skywater_up_day_e3.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 1841928,
+      "sha256": "b2d4f7a41d5bf015d27e7653ff2d0463d3b6b46efb6eb15b1f1b21613d1eb05a"
+    },
+    {
+      "path": "firmware/0700/ml/nnpfr_4032_2268.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 11080868,
+      "sha256": "99d6a25f1742ba2f132b33cc074f585650f52ae665737dd286503552c471ff51"
+    },
+    {
+      "path": "firmware/0700/ml/nnpfr_4032_3024.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 14975512,
+      "sha256": "1406f477b949dfa2ae6167dcb43d631a302f05a7add7e189c9ac6f3991b1d9bf"
+    },
+    {
+      "path": "firmware/0700/ml/nnpfr_4096_2304.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 9875588,
+      "sha256": "132b25ba983ac76b5435db2ff908603e0acddda35b8031494827ebe883835d6f"
+    },
+    {
+      "path": "firmware/0700/ml/nnpfr_4096_3072.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 13150684,
+      "sha256": "f67f7767aa2708a0a7aff628119a2807cb0b8ffe807794c8d64b8361d4a38aa1"
+    },
+    {
+      "path": "firmware/0700/ml/parsing.json.eng",
+      "group": "ML",
+      "source_release": "0200",
+      "first_verified": "0200",
+      "bytes": 950320,
+      "sha256": "27055f8b8b0ea0087dc34f5d8285f3ab1a304260a00d2d0cacbca686129760be"
+    },
+    {
+      "path": "firmware/0700/ota/0700-open.zip",
+      "group": "OTA",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 389583238,
+      "sha256": "99a57faaadc140dd48fb529dba68de9a7ad2831d0a72b34b007fb62703b7d3e8"
+    },
+    {
+      "path": "firmware/0700/package/wa151.cfg.xml",
+      "group": "XML",
+      "source_release": "0700",
+      "first_verified": "0700",
+      "bytes": 12521,
+      "sha256": "817754d6fd8b1366206692f146b02dbceefcc09ad1da9a773183b5a894e1ddae"
+    }
+  ]
+}

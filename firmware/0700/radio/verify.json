@@ -1,0 +1,100 @@
+{
+  "images": {
+    "ap": {
+      "plain_cksum_expected": "0x7c22c722",
+      "plain_cksum_actual": "0x7c22c722",
+      "match": true,
+      "payload_size": 362592,
+      "stream_sha256": "4e912fdf6296161534f8ee3a9ffc6e0d4279004c2baaba897df7c7e2b23d281e",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "offset": 0,
+          "size": 362564,
+          "address": 1932787712,
+          "sha256": "a7258598e8741a9c29116958fd14242b44aa7b18e0d4937defa3fba2941f9b6f"
+        }
+      ]
+    },
+    "scp": {
+      "plain_cksum_expected": "0x590559b3",
+      "plain_cksum_actual": "0x590559b3",
+      "match": true,
+      "payload_size": 46208,
+      "stream_sha256": "c507634fed4c827590cca5c64408773d6dc7f2cdf10ff3537764698bdd16d483",
+      "chunks": [
+        {
+          "id": "BLM0",
+          "offset": 0,
+          "size": 46188,
+          "address": 1644167168,
+          "sha256": "9362ef18682cffc65ff14dc9b95fcd96e2589d18eb4da514508c6f7f9da43c9f"
+        }
+      ]
+    },
+    "dsp": {
+      "plain_cksum_expected": "0x3b602ac3",
+      "plain_cksum_actual": "0x3b602ac3",
+      "match": true,
+      "payload_size": 255552,
+      "stream_sha256": "729483845d3f463ddc79fa0557f2ca2cfe42c14e0eb5fe1be3fb08e9bc345504",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "offset": 0,
+          "size": 255552,
+          "address": 1931476992,
+          "sha256": "729483845d3f463ddc79fa0557f2ca2cfe42c14e0eb5fe1be3fb08e9bc345504"
+        }
+      ]
+    },
+    "l1c": {
+      "plain_cksum_expected": "0xb2570c6f",
+      "plain_cksum_actual": "0xb2570c6f",
+      "match": true,
+      "payload_size": 646432,
+      "stream_sha256": "d25fd6d29652faf8b55cfa9c24b38e89f31923e8380e60d2f1090b7e60af17bd",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "offset": 0,
+          "size": 315348,
+          "address": 1895825408,
+          "sha256": "8a40e5efbf188a7a60e7011ef9bfa7f0397e72f1bd7a5aa49feac1b195cc4f80"
+        },
+        {
+          "id": "L1C2",
+          "offset": 315360,
+          "size": 331064,
+          "address": 1929478144,
+          "sha256": "dba2538684da201a1a3eef6b4431975cbfb0dd3c8c1b0c62b7b82af5a2f40001"
+        }
+      ]
+    },
+    "cp": {
+      "plain_cksum_expected": "0x64e158e6",
+      "plain_cksum_actual": "0x64e158e6",
+      "match": true,
+      "payload_size": 515552,
+      "stream_sha256": "1968f5f939d9a3d6292582e4871ea3373cbb7f3d4acdf12e14001dfbc58d31de",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "offset": 0,
+          "size": 456920,
+          "address": 1879048192,
+          "sha256": "fa0f5975a88976cfac63c5af4e2a924d746a9d3b4145051a15521bfbc1dde5e4"
+        },
+        {
+          "id": "CP2",
+          "offset": 456928,
+          "size": 58612,
+          "address": 1933352960,
+          "sha256": "5a4cc3cb962e248a0dfef373bddd5b0c928e28555a6e128b29ec716b96df4ad5"
+        }
+      ]
+    }
+  },
+  "ok": true,
+  "ap_addr": "0x73340000"
+}

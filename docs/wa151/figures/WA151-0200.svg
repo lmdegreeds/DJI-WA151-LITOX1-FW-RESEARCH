@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2282" viewBox="0 0 1200 2282" role="img">
+<title>DJI Lito X1 · 01.00.0200 · Firmware image tree</title>
+<rect width="1200" height="2282" fill="white"/>
+<path d="M47 187 V218q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 187 V266q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 187 V314q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 187 V362q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 187 V410q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 502 V533q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 625 V656q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 679 V704q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 679 V752q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 775 V800q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 775 V848q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 625 V896q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 919 V944q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 919 V992q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 919 V1040q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 625 V1088q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 625 V1136q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 1228 V1259q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 1228 V1307q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M47 1228 V1355q0 8 8 8H68" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 1378 V1403q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1426 V1451q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1426 V1499q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1426 V1547q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1426 V1595q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 1378 V1643q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 1378 V1691q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M81 1378 V1739q0 8 8 8H102" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V1787q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V1835q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V1883q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V1931q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V1979q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V2027q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<path d="M115 1762 V2075q0 8 8 8H136" fill="none" stroke="#0c7375" stroke-width="2.25"/>
+<rect x="22" y="18" width="1156" height="112" rx="12" fill="#0b2949" stroke="none" stroke-width="1.4"/>
+<text x="46" y="63" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="33" font-weight="700" fill="white">V01.00.0xxx_wa151_dji_system.bin</text>
+<text x="46" y="105" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="600" fill="#b7dfea">DJI Lito X1   /   WA151   /   FIRMWARE IMAGE TREE</text>
+<text x="1152" y="66" text-anchor="end" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="32" font-weight="700" fill="white">01.00.0200</text>
+<text x="1152" y="104" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="600" fill="#b7dfea">ANDROID BUILD   30090</text>
+<rect x="22" y="143" width="1156" height="52" rx="9" fill="#0b2949" stroke="none" stroke-width="1.4"/>
+<text x="43" y="177" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="white">01    /    TAR package</text>
+<text x="1153" y="176" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="600" fill="#c4e9f4">wa151.cfg.sig   +   11 signed modules</text>
+<rect x="68" y="205" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 226)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="233" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">wa151.cfg.sig</text>
+<text x="414" y="233" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="17.94" font-weight="400" fill="#122a42">Signed XML manifest  ·  module versions, sizes and MD5</text>
+<text x="1156" y="232" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">PRAK</text>
+<rect x="68" y="253" width="1109" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 274)"><path d="M-6-1v-5a6 6 0 0112 0v5" fill="none" stroke="#bc7205" stroke-width="2.7"/><rect x="-10" y="-2" width="20" height="14" rx="2" fill="#fff5d9" stroke="#bc7205" stroke-width="2.6"/><path d="M0 3v4" stroke="#bc7205" stroke-width="2.4"/></g>
+<text x="117" y="281" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">0802   E3</text>
+<text x="414" y="281" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">00.10.05.31   /   OTA ZIP unavailable</text>
+<text x="1156" y="280" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#925500">STUE</text>
+<rect x="68" y="301" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 322)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="329" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">1100   Battery ×6</text>
+<text x="414" y="329" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">B38P / B38K / B39P / B39K / BTPP / BTPK</text>
+<text x="1156" y="328" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">STUE · Source 0600</text>
+<rect x="68" y="349" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 370)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="377" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">1200   ESC ×2</text>
+<text x="414" y="377" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="17.61" font-weight="400" fill="#122a42">mc01  ·  Source 0500       /       mc02  ·  Source 0600</text>
+<text x="1156" y="376" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">STUE</text>
+<rect x="68" y="397" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 418)"><path d="M-6-1v-5a6 6 0 0112 0v5" fill="none" stroke="#bc7205" stroke-width="2.7"/><rect x="-10" y="-2" width="20" height="14" rx="2" fill="#fff5d9" stroke="#bc7205" stroke-width="2.6"/><path d="M0 3v4" stroke="#bc7205" stroke-width="2.4"/></g>
+<text x="117" y="425" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">2603   GNSS ×2</text>
+<text x="414" y="425" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">uc6580 / bk1661</text>
+<text x="1156" y="424" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#925500">STUE</text>
+<rect x="22" y="458" width="1156" height="52" rx="9" fill="#0b2949" stroke="none" stroke-width="1.4"/>
+<text x="43" y="492" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="white">02    /    E3   ·   Partition capture</text>
+<text x="1153" y="491" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="600" fill="#c4e9f4">Independent source   /   main slot 0200</text>
+<rect x="68" y="520" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 541)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="548" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">eMMC capture</text>
+<text x="414" y="548" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18.63" font-weight="400" fill="#122a42">bootarea, normal, scp, tos, system, vendor, squashfs</text>
+<text x="1156" y="547" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Build 30090</text>
+<rect x="22" y="581" width="1156" height="52" rx="9" fill="#0b2949" stroke="none" stroke-width="1.4"/>
+<text x="43" y="615" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="white">03    /    Boot and flight software</text>
+<text x="1153" y="614" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="600" fill="#c4e9f4">IMaH v2   /   STBE   /   5 of 5 decrypted</text>
+<rect x="68" y="643" width="1109" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 664)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="671" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">bootarea.img</text>
+<text x="414" y="671" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="16.7" font-weight="400" fill="#122a42">Two signed containers  ·  bootloader and flight controller</text>
+<text x="1156" y="670" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">E3</text>
+<rect x="102" y="691" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 712)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="719" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">bootloader</text>
+<text x="414" y="719" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK  +  BLFA   /   bootloader code</text>
+<text x="1156" y="718" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">0x400</text>
+<rect x="102" y="739" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 760)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="767" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">M7 · m7firmware</text>
+<text x="414" y="767" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">M7FW  +  REC1   /   flight code and records</text>
+<text x="1156" y="766" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">0x150000</text>
+<rect x="136" y="787" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 808)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="815" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">M7FW</text>
+<text x="414" y="815" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18.27" font-weight="400" fill="#122a42">ARMv7E-M  ·  Thumb-2  /  vectors, modules, parameters</text>
+<text x="1156" y="814" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">1,562,761 bytes</text>
+<rect x="136" y="835" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 856)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="863" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">REC1</text>
+<text x="414" y="863" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">Structured records and auxiliary data</text>
+<text x="1156" y="862" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">393,232 bytes</text>
+<rect x="68" y="883" width="1109" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 904)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="911" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">normal.img</text>
+<text x="414" y="911" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">KERN  +  KN01…KN17  +  LRFS  +  three device trees</text>
+<text x="1156" y="910" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">22 descriptors</text>
+<rect x="102" y="931" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 952)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="959" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">KERN + KN01…17</text>
+<text x="414" y="959" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="17.94" font-weight="400" fill="#122a42">Linux 5.4.123-rt59  ·  ARM64 Image  ·  IKCONFIG / vDSO</text>
+<text x="1156" y="958" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">18,024,456 bytes</text>
+<rect x="102" y="979" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1000)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="1007" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">LRFS</text>
+<text x="414" y="1007" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="15.62" font-weight="400" fill="#122a42">initramfs  /  CPIO newc  /  init, init.rc, file_fstab_a and _b</text>
+<text x="1156" y="1006" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">2,815,488 bytes</text>
+<rect x="102" y="1027" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1048)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="1055" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">LDTB / DTB2 / DTB3</text>
+<text x="414" y="1055" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">Device trees  ·  FDT</text>
+<rect x="68" y="1075" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 1096)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="1103" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">scp.img</text>
+<text x="414" y="1103" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLM0   /   subsystem processor firmware</text>
+<text x="1156" y="1102" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">E3</text>
+<rect x="68" y="1123" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 1144)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="1151" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">tos.img</text>
+<text x="414" y="1151" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">LATF  +  TZOS   /   BL31  +  OP-TEE</text>
+<text x="1156" y="1150" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">STBE</text>
+<rect x="22" y="1184" width="1156" height="52" rx="9" fill="#0b2949" stroke="none" stroke-width="1.4"/>
+<text x="43" y="1218" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="white">04    /    Filesystems and applications</text>
+<text x="1153" y="1217" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="600" fill="#c4e9f4">Main slot   /   0200</text>
+<rect x="68" y="1246" width="1109" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 1267)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="1274" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">system.img</text>
+<text x="414" y="1274" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18.63" font-weight="400" fill="#122a42">ext4   /   Android 9  ·  ELF, shared libraries, JSON</text>
+<text x="1156" y="1273" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">dm-verity</text>
+<rect x="68" y="1294" width="1109" height="42" rx="7" fill="#f0f7fb" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 1315)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="1322" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">squashfs.img</text>
+<text x="414" y="1322" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">SQFS → SquashFS 4.0   /   DEFLATE   /   bin, lib64</text>
+<text x="1156" y="1321" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">16 KiB blocks</text>
+<rect x="68" y="1342" width="1109" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(92 1363)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="117" y="1370" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">vendor.img</text>
+<text x="414" y="1370" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">ext4   /   TA, ML, DSP, modem firmware</text>
+<text x="1156" y="1369" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">109 IMaH files</text>
+<rect x="102" y="1390" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1411)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="1418" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">TA · OP-TEE</text>
+<text x="414" y="1418" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">STBE  /  TZTA → ELF64  ·  AArch64</text>
+<text x="1156" y="1417" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">4 / 4</text>
+<rect x="136" y="1438" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1459)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1466" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">FW Verify</text>
+<text x="414" y="1466" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">09db16c0… .ta</text>
+<text x="1156" y="1465" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1486" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1507)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1514" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">NFZ</text>
+<text x="414" y="1514" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">789463d1… .ta</text>
+<text x="1156" y="1513" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1534" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1555)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1562" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">ADS-B</text>
+<text x="414" y="1562" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">ad09a153… .ta</text>
+<text x="1156" y="1561" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1582" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1603)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1610" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">AMT</text>
+<text x="414" y="1610" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">e91c9402… .ta</text>
+<text x="1156" y="1609" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="102" y="1630" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1651)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="151" y="1658" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">ML · .eng.enc</text>
+<text x="414" y="1658" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">STBE  ·  38 configs + 49 model files  →  .eng</text>
+<text x="1156" y="1657" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">87 / 87 · Source 0200</text>
+<rect x="102" y="1678" width="1075" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1699)"><path d="M-6-1v-5a6 6 0 0112 0v5" fill="none" stroke="#bc7205" stroke-width="2.7"/><rect x="-10" y="-2" width="20" height="14" rx="2" fill="#fff5d9" stroke="#bc7205" stroke-width="2.6"/><path d="M0 3v4" stroke="#bc7205" stroke-width="2.4"/></g>
+<text x="151" y="1706" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">DSP ×12</text>
+<text x="414" y="1706" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">STBE  /  DSPF  ·  dspN, dspN_no_EC, ss_dspN</text>
+<text x="1156" y="1705" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#925500">Container only</text>
+<rect x="102" y="1726" width="1075" height="42" rx="7" fill="#e1f2ff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(126 1747)"><rect x="-10" y="-8" width="20" height="16" rx="3" fill="#d2ebed" stroke="#0c7375" stroke-width="2"/></g>
+<text x="151" y="1754" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">Sparrow2</text>
+<text x="414" y="1754" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">/vendor/modem_firmware/sparrow2</text>
+<text x="1156" y="1753" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">TBIE + SDRH</text>
+<rect x="136" y="1774" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1795)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1802" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">ap.img</text>
+<text x="414" y="1802" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK   /   application</text>
+<text x="1156" y="1801" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1822" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1843)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1850" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">cp.img</text>
+<text x="414" y="1850" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK + CP2   /   control</text>
+<text x="1156" y="1849" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1870" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1891)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1898" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">dsp.img</text>
+<text x="414" y="1898" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK   /   signal processing</text>
+<text x="1156" y="1897" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1918" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1939)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1946" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">l1c.img</text>
+<text x="414" y="1946" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK + L1C2   /   physical layer</text>
+<text x="1156" y="1945" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="1966" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 1987)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="1994" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">scp.img</text>
+<text x="414" y="1994" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLM0   /   modem subsystem</text>
+<text x="1156" y="1993" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Source 0200</text>
+<rect x="136" y="2014" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 2035)"><circle r="12" stroke="#3875ae" stroke-width="2.4" fill="white"/><path d="M0-12a12 12 0 000 24z" fill="#3875ae"/></g>
+<text x="185" y="2042" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">bootarea.img</text>
+<text x="414" y="2042" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">BLLK + BLFA   /   LK runtime dump only</text>
+<text x="1156" y="2041" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Partial · 0200</text>
+<rect x="136" y="2062" width="1041" height="42" rx="7" fill="#ffffff" stroke="#c6d8e6" stroke-width="1.4"/>
+<g transform="translate(160 2083)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="185" y="2090" text-anchor="start" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="20" font-weight="700" fill="#0b2949">SDRH ×6</text>
+<text x="414" y="2090" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#122a42">amt, pwr, ipc, share_info, cp_nvram, rf_nvram</text>
+<text x="1156" y="2089" text-anchor="end" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#0c7375">Data files</text>
+<rect x="22" y="2124" width="1156" height="137" rx="10" fill="#eaf4fa" stroke="#c0d5e7" stroke-width="1.4"/>
+<text x="44" y="2156" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#0b2949">IMaH v2    /    PRAK · RSA-3072    /    SHA-256 payload digest    /    AES-CTR · STUE, STBE, TBIE</text>
+<g transform="translate(59 2193)"><circle r="13" fill="#098346"/><path d="M-6 0l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="83" y="2199" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="600" fill="#122a42">Available</text>
+<g transform="translate(266 2193)"><path d="M-6-1v-5a6 6 0 0112 0v5" fill="none" stroke="#bc7205" stroke-width="2.7"/><rect x="-10" y="-2" width="20" height="14" rx="2" fill="#fff5d9" stroke="#bc7205" stroke-width="2.6"/><path d="M0 3v4" stroke="#bc7205" stroke-width="2.4"/></g>
+<text x="290" y="2199" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="600" fill="#122a42">No verified plaintext</text>
+<g transform="translate(565 2193)"><circle r="12" stroke="#3875ae" stroke-width="2.4" fill="white"/><path d="M0-12a12 12 0 000 24z" fill="#3875ae"/></g>
+<text x="589" y="2199" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="600" fill="#122a42">Partial</text>
+<g transform="translate(750 2193)"><rect x="-10" y="-8" width="20" height="16" rx="3" fill="#d2ebed" stroke="#0c7375" stroke-width="2"/></g>
+<text x="774" y="2199" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="600" fill="#122a42">Group</text>
+<text x="930" y="2199" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#0c7375">Source = release ID</text>
+<text x="44" y="2237" text-anchor="start" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#405971">Checks refer to extracted data or verified plaintext. A matching image may be sourced from another release.</text>
+</svg>

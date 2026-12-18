@@ -1,0 +1,15 @@
+/work/
+**/__pycache__/
+*.pyc
+*.dec.bin
+*.img
+*.fw.sig
+*.cfg.sig
+*.enc
+*.ta
+*.dat.br
+*.zip
+*.raw
+unpacked*/
+!/firmware/0700/ota/0700-open.zip
+*.sig

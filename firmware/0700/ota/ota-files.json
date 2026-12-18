@@ -1,0 +1,274 @@
+{
+  "META-INF/com/android/metadata": {
+    "bytes": 298,
+    "sha256": "12f5b3de1e1a30d687afdfea453fa40d6f8e83876dd5452746ca1ddec5272299"
+  },
+  "META-INF/com/android/otacert": {
+    "bytes": 1383,
+    "sha256": "d3bdc0a566a05e95523a49174748c11e64ee843cb592febf276f421687252c12"
+  },
+  "META-INF/com/google/android/update-binary": {
+    "bytes": 1778160,
+    "sha256": "9421443b1475b7007dc659a9aa52f5bebb0a2a0dfb619f860383cf4dd11705c8"
+  },
+  "META-INF/com/google/android/updater-script": {
+    "bytes": 4647,
+    "sha256": "00fcb22f850370629a12a60ea40e7504172f3e677482450fcfc6f643f3d25165"
+  },
+  "compatibility.zip": {
+    "bytes": 4825,
+    "sha256": "bc6f94ce702f030328d41cfd7ce2d50905691c0ad4b41b632d85992ac43876a1"
+  },
+  "squashfs.img": {
+    "bytes": 80527360,
+    "sha256": "5cb38bc7cd48eb5b9ec3e5859f3b2b2fe8dfdd6824e1166856882b352d88cff5"
+  },
+  "system.new.dat.br": {
+    "bytes": 186240352,
+    "sha256": "f33367e12fb87264fcb968e0139e4d293a9d1738dfd9f9f2ff9c817a95d718d5"
+  },
+  "system.patch.dat": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "system.transfer.list": {
+    "bytes": 2684,
+    "sha256": "c4c4d3362ded44238214c0ea7c24963ae85be83a2a50ac1726ea2c56716c4efb"
+  },
+  "vendor/build.prop": {
+    "bytes": 712,
+    "sha256": "5f2b04ec32b465b7aa5b4a4144dfc0abf79c28ec2a28f1750d159ca4379be8ee"
+  },
+  "vendor/default.prop": {
+    "bytes": 210,
+    "sha256": "a7382d480b5f2a19d9ad8e42c8cbd261c4dfaca269ce793e0fa33b119220e473"
+  },
+  "vendor/etc/NOTICE.xml.gz": {
+    "bytes": 844,
+    "sha256": "9832b1e82a8bcfc1976b7669f07a5395ca381fcfa2786c33183d61c081ce70da"
+  },
+  "vendor/etc/boottime.cfg": {
+    "bytes": 574,
+    "sha256": "da8fc8b8ecfd7db7bb45d468774f1c567509f72677c93a5a83c7d5b69f168e36"
+  },
+  "vendor/etc/file_contexts": {
+    "bytes": 37482,
+    "sha256": "a1228d63e0954184c8fc5c80041c61bf454b248b79f41b37a976ae8aae077f03"
+  },
+  "vendor/etc/fstab.eagle3": {
+    "bytes": 1572,
+    "sha256": "f381e5648219dfe25b32c231a48b24d1781c951cf1aeefc8fa14c89f5899c208"
+  },
+  "vendor/etc/raw_grain00/rand1.bin": {
+    "bytes": 25165824,
+    "sha256": "cfddb95f8219693c0c5cddb678a0e94d25fc4059165a1c764bfdfcb7221019ef"
+  },
+  "vendor/etc/raw_grain00/rand2.bin": {
+    "bytes": 25165824,
+    "sha256": "1066aeea9bdb8cceae26aba9b6bf94d7d33dfff7c3cc024dbca00ffc9d58e1f8"
+  },
+  "vendor/etc/raw_grain00/rand3.bin": {
+    "bytes": 25165824,
+    "sha256": "ee68e12c15ce7dc47a9e74833313160a56041f14a2110227b042b29bde1984b0"
+  },
+  "vendor/etc/seccomp_policy/configstore@1.1.policy": {
+    "bytes": 1422,
+    "sha256": "3525a280a99e6c9f8c191f231cb56709080bcef0bfd35e6c33f368c45f7b3ade"
+  },
+  "vendor/etc/selinux/plat_pub_versioned.cil": {
+    "bytes": 726518,
+    "sha256": "7e1e31b797defa6e329d1779732e765fca742efdffa39479bb8926bcf1eafa0b"
+  },
+  "vendor/etc/selinux/plat_sepolicy_vers.txt": {
+    "bytes": 5,
+    "sha256": "1251c6c76b6c0df5dc99c090ee281e2f03c3526b43314c548e789cf5ca81f577"
+  },
+  "vendor/etc/selinux/precompiled_sepolicy": {
+    "bytes": 462276,
+    "sha256": "7da261cc08e7ba12704dcfccaaf4f394dd4a24e7b366012dd80d267c62695ed7"
+  },
+  "vendor/etc/selinux/precompiled_sepolicy.plat_and_mapping.sha256": {
+    "bytes": 65,
+    "sha256": "16b396c38f936db198eb29eab4dd3a466899a793f75abeccddbd4d869234818d"
+  },
+  "vendor/etc/selinux/vendor_file_contexts": {
+    "bytes": 10149,
+    "sha256": "68b23b3c10070fd44e3f1d4c62c215cfdde79c37b33e9ccd96bdb2a786bf4f66"
+  },
+  "vendor/etc/selinux/vendor_hwservice_contexts": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vendor/etc/selinux/vendor_mac_permissions.xml": {
+    "bytes": 101,
+    "sha256": "9fc6e3bc49b67055ec3e2059f5fce7c7e5b72069697d82f963aec4dd2d61fcf0"
+  },
+  "vendor/etc/selinux/vendor_property_contexts": {
+    "bytes": 218,
+    "sha256": "0a14d5b446335f8e4a1c99c356e32cdbe0e4e16e57376715e82fbbb0aaa170bc"
+  },
+  "vendor/etc/selinux/vendor_seapp_contexts": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vendor/etc/selinux/vendor_sepolicy.cil": {
+    "bytes": 295736,
+    "sha256": "0daef6bbbb710f21226f917aa552a0836e5b38acc6522264c469126175ddd5ea"
+  },
+  "vendor/etc/selinux/vndservice_contexts": {
+    "bytes": 65,
+    "sha256": "81594a08b6880f5a15d3c76c9b2d26d9785c9b60d9dd2b230665c596b2573047"
+  },
+  "vendor/etc/vintf/compatibility_matrix.xml": {
+    "bytes": 323,
+    "sha256": "64fd68e063b343141fabe3f70fdb8e3ad07d7b5bb4f127d2a0f82c9183123855"
+  },
+  "vendor/etc/vmtouch.files": {
+    "bytes": 36,
+    "sha256": "e191b38b33c9584c4f4d83887614059043c3756702bed18dfd30902a3dd76ebf"
+  },
+  "vendor/firmware/aic_powerlimit_8800d80.txt": {
+    "bytes": 3705,
+    "sha256": "a89e35e5c4aed1d51170d726cb9cca6d1ad4047aa2e906044100987bdc230afa"
+  },
+  "vendor/firmware/aic_userconfig_8800d80.txt": {
+    "bytes": 2851,
+    "sha256": "5d7cf18de65fad182a1d50612d77ccca1397a42cea06a81c14a9ccd2b53c8c5f"
+  },
+  "vendor/firmware/aicbt.conf": {
+    "bytes": 390,
+    "sha256": "cf22ae28308619099258501e19e53fcfbeca5d5abc613d698b9a70c1703fd38e"
+  },
+  "vendor/firmware/fmacfw_8800D80_pcie.bin": {
+    "bytes": 316076,
+    "sha256": "3c7c17199f2f20081c3a1255d92386d1ea7f493cb31744a03899db66c0e709d7"
+  },
+  "vendor/firmware/fw_adid_8800d80_u02.bin": {
+    "bytes": 1708,
+    "sha256": "a526cbd02fcdc495f049f3ad6b5933cb08cd984b16790c716a060d582fee1a56"
+  },
+  "vendor/firmware/fw_patch_8800d80_u02.bin": {
+    "bytes": 31584,
+    "sha256": "d405a451f795edde26c43ba26e17d9d2e23016678a2f1f58ad3e58b973708b71"
+  },
+  "vendor/firmware/fw_patch_8800d80_u02_ext0.bin": {
+    "bytes": 16248,
+    "sha256": "ea0286332736cf96b285ea102eef01298a156615b5eec3bfb21e57356aa2073a"
+  },
+  "vendor/firmware/fw_patch_table_8800d80_u02.bin": {
+    "bytes": 1280,
+    "sha256": "f356627e54493a1829d68461e5de5550e84594444bc79538ed395d6e021965a7"
+  },
+  "vendor/firmware/lmacfw_rf_pcie.bin": {
+    "bytes": 245790,
+    "sha256": "b284bbd53b903a427f7c3417450cdfe7bd0db8a9bf421b9d6450f16145369b7f"
+  },
+  "vendor/model/nnf/etc/proxy_nn_cfg.json": {
+    "bytes": 53228,
+    "sha256": "d82ea66a1adad1508e5185757559e89d9ddbe8ebc28980e4f00a9e9f9acc755e"
+  },
+  "vendor/model/nnf/model/cap33_1x_day3in1_512_32.json": {
+    "bytes": 9210028,
+    "sha256": "101e9e8fb6fbc46d39b0f61b0d9ef92397cdbbb696fc6564b524616f5a785b95"
+  },
+  "vendor/model/nnf/model/cap33_1x_day4in1_512_32.json": {
+    "bytes": 9064172,
+    "sha256": "7ac07f0a9b60f6e04e1197c3d36b96dc20ab0d5f219b0c25bd30a7e58bfdbeb4"
+  },
+  "vendor/model/nnf/model/cap33_1x_day5in1_512_32.json": {
+    "bytes": 4605568,
+    "sha256": "2bff9867c68ca8ee5dff25b6948aa10b9e6c03d301a40f9a124f96c25938c685"
+  },
+  "vendor/model/nnf/model/cap33_1x_day5in1_512_32_1.json": {
+    "bytes": 2974820,
+    "sha256": "7e816c68dbe858635dda67fe3b89a299e24d3a2614fe10f30c7f1a13306d08f6"
+  },
+  "vendor/model/nnf/model/cap33_1x_day5in1_512_32_2.json": {
+    "bytes": 2814996,
+    "sha256": "9771914eb8c7dd6381eb36812dffd0036e64ca0fd85b5ccb4f718d4032fee0cb"
+  },
+  "vendor/model/nnf/model/cap33_1x_night3in1_512_32.json": {
+    "bytes": 8924524,
+    "sha256": "7c06ba6b4678b3e259b636f701e21e2ad763cb66f4a64fcf67ff5887d71404fd"
+  },
+  "vendor/model/nnf/model/cap33_1x_night4in1_512_32.json": {
+    "bytes": 8927500,
+    "sha256": "c7ca1924decbcb2adf68761790ab65d3b62fff66f848d447d8a6ae1f1d4a0583"
+  },
+  "vendor/model/nnf/model/cap33_1x_night5in1_512_32.json": {
+    "bytes": 5060948,
+    "sha256": "f2f56b0e60d80a226d5805a184efb2919dc2e5b5ee9a92f53e4fef010e943208"
+  },
+  "vendor/model/perception/cnn_app/self_test/fblr_mt_gt.bin": {
+    "bytes": 262144,
+    "sha256": "5fac986592c6f92c2e90a8434ff6a3e3fd88735e7ab931ad4f04597449c9dcee"
+  },
+  "vendor/model/perception/cnn_app/self_test/fblr_mt_input.bin": {
+    "bytes": 1048576,
+    "sha256": "ae99c2138c3945bb7252237f386d6ab0ce785816aa29215cbfd95049489db607"
+  },
+  "vendor/model/perception/cnn_app/visp_down_left.bin": {
+    "bytes": 262144,
+    "sha256": "07b3af1a9eca79a06ed5c761ec17e9c3d4d8a000cc2df1049d5331c6d1f2ed06"
+  },
+  "vendor/model/perception/cnn_app/visp_front_left.bin": {
+    "bytes": 262144,
+    "sha256": "82a9f7a40d897eedb29b6f52c49753b7a9cfe53e446f658240752c3953b43f9c"
+  },
+  "vendor/model/perception/cnn_app/visp_front_right.bin": {
+    "bytes": 262144,
+    "sha256": "6423604fb53de4ac3ef4020e5a976ea4dbf007ad38d672db8b89638679fbc9d3"
+  },
+  "vendor/model/perception/cnn_app/visp_rear_left.bin": {
+    "bytes": 262144,
+    "sha256": "d56a281fbbf3bf105ec719b1ce0f336b1e9c7b47eee72543a66df22abce1208b"
+  },
+  "vendor/model/perception/cnn_app/visp_rear_right.bin": {
+    "bytes": 262144,
+    "sha256": "5debc2130754f4b27fc7dc7937baa392b45e9e3c64283ca87be902688597f3b7"
+  },
+  "vendor/model/perception/cnn_app/visp_up_left.bin": {
+    "bytes": 262144,
+    "sha256": "0d9ee4617d4c7c76d129b16ce7f3e39c9237f750cb90336121e3b1619c0e6718"
+  },
+  "vendor/modem_firmware/sparrow2/amt.bin": {
+    "bytes": 428128,
+    "sha256": "a19e4f09ff2abf8e6041d3c752670fc233ffbcdcc15ede1da321609347f4fd28"
+  },
+  "vendor/modem_firmware/sparrow2/cp_nvram.bin": {
+    "bytes": 1120,
+    "sha256": "04993c92ed3cc537bfa85856b765b85285c3da59858757a1e6aa94428039fdc9"
+  },
+  "vendor/modem_firmware/sparrow2/ipc.bin": {
+    "bytes": 864,
+    "sha256": "9f753a44a072f6e17b8b76e633314d686df878a0a9a3b274f80ba6550087ae1d"
+  },
+  "vendor/modem_firmware/sparrow2/pwr.bin": {
+    "bytes": 123248,
+    "sha256": "603de20719315dbb54267a2905ff4bf3b2b621a72ac96a191358ab174a7a8c83"
+  },
+  "vendor/modem_firmware/sparrow2/rf_nvram.bin": {
+    "bytes": 10336,
+    "sha256": "e463d82808f062f09cb3f9bca672bd0970ad6e44ddce22161c0934bcdd580578"
+  },
+  "vendor/modem_firmware/sparrow2/share_info.bin": {
+    "bytes": 80,
+    "sha256": "15b4f6d6b296a86d11fd906db0e6147a093d20349a5708b46affc785b020400f"
+  },
+  "vendor/nfz/country_boundary.bin": {
+    "bytes": 35489262,
+    "sha256": "740ae3fa10d2dd908c458dc4c66f228757e2fe4e6541e5d139598e4402e2775d"
+  },
+  "vendor/nfz/etd6405_sn_db.bin": {
+    "bytes": 261224,
+    "sha256": "af4bfa3baea09433b4d586e81003bd31f3965a02ca4eed64b6acfa826b4bd284"
+  },
+  "vendor/nfz/nfz.bin": {
+    "bytes": 16802734,
+    "sha256": "fe3e92b32ca7086f7ff7635e828e8147b67d6c8b878fdacdb48e5cf39c45791c"
+  },
+  "vendor/ueventd.rc": {
+    "bytes": 687,
+    "sha256": "8a1682ffe7fec48f1ac9f1b3ede8fdfee6ca37a81bf71e6c11537eb4ce0b00de"
+  }
+}

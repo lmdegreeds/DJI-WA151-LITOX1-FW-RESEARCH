@@ -1,0 +1,11 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.svg -text
+*.out binary
+*.eng binary
+*.bin binary
+*.elf binary
+*.png binary
+*.sig binary
+/firmware/0700/ota/0700-open.zip filter=lfs diff=lfs merge=lfs -text
